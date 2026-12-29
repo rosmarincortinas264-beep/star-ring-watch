@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="保存本机游戏战绩，提交本地出航计划。">
+  <title>舰长档案｜星环守望</title>
+  <link rel="icon" href="image/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/arcade.css">
+  <script src="js/site.js" defer></script>
+  <script src="js/scores.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html" aria-label="星环守望首页"><span class="brand-mark" aria-hidden="true">✦</span><span class="brand-copy"><strong>星环守望</strong><small>ORBITAL WATCH / 2089</small></span></a><button class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="主导航"><a href="index.html">任务简报</a><a href="game.html">进入星环</a><a href="guide.html">飞行手册</a><a href="scores.html" aria-current="page">舰长档案</a><a href="about.html">项目档案</a></nav></div></header>
+  <main id="main-content">
+    <section class="page-banner"><div class="page-width page-banner__inner"><div><p class="eyebrow">CAPTAIN LOG · LOCAL ARCHIVE</p><h1>每趟航行，<br><em>都算数。</em></h1><p>战绩只留在这台设备的浏览器里。写下呼号，登记下一次出航计划，或者清空本地记录重新开始。</p></div><div class="banner-orbit banner-orbit--records" aria-hidden="true"><span>✧</span><b>LOG</b><i></i></div></div></section>
+    <div class="page-width records-layout">
+      <section class="records-section" aria-labelledby="leaderboard-title"><div class="records-heading"><div><p class="eyebrow">TOP FLIGHT RECORDS</p><h2 id="leaderboard-title">本机航次榜</h2></div><button class="text-button" id="clear-scores" type="button">清空本机记录</button></div><p class="section-intro">最多展示 12 条。最高分优先，同分时较早保存的记录排在前面。</p>
+        <div class="table-wrap records-table-wrap"><table class="data-table score-table" id="score-table"><caption class="sr-only">当前设备保存的航次战绩</caption><thead><tr><th scope="col">排名</th><th scope="col">舰长呼号</th><th scope="col">得分</th><th scope="col">航段</th><th scope="col">航时</th><th scope="col">日期</th></tr></thead><tbody id="score-rows"></tbody></table><div class="records-empty" id="records-empty"><span aria-hidden="true">✦</span><strong>档案还没有记录</strong><p>去驾驶舱完成一趟航行，保存战绩后它会显示在这里。</p><a class="button button--primary" href="game.html">开始第一趟 <span aria-hidden="true">↗</span></a></div></div>
+      </section>
+      <aside class="record-aside"><p class="eyebrow">FLIGHT PLAN</p><h2>登记一份出航计划。</h2><p>表单会检查呼号和电子邮箱格式。提交后在页面上显示回执；信息只写入当前浏览器，不会发送给任何服务器。</p>
+        <form class="mission-form" id="mission-form" novalidate>
+          <div class="form-field"><label for="mission-callsign">舰长呼号 <span aria-hidden="true">*</span></label><input id="mission-callsign" name="callsign" type="text" autocomplete="nickname" minlength="2" maxlength="12" required aria-describedby="callsign-error" placeholder="2–12 个字符"><small class="field-error" id="callsign-error"></small></div>
+          <div class="form-field"><label for="mission-email">联系邮箱 <span aria-hidden="true">*</span></label><input id="mission-email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" placeholder="captain@example.com"><small class="field-error" id="email-error"></small></div>
+          <div class="form-field"><label for="mission-route">计划航线</label><select id="mission-route" name="route"><option value="标准巡航">标准巡航</option><option value="星核采集">星核采集</option><option value="守门核心挑战">守门核心挑战</option></select></div>
+          <label class="check-field"><input type="checkbox" id="mission-consent" required aria-describedby="consent-error"><span>我知道这只是本地演示回执，不会真的发送联系信息。<span aria-hidden="true">*</span></span></label><small class="field-error" id="consent-error"></small>
+          <button class="button button--primary button--full" type="submit">登记出航计划 <span aria-hidden="true">↗</span></button>
+          <p class="form-feedback" id="mission-feedback" role="status" aria-live="polite" tabindex="-1"></p>
+        </form>
+        <div class="privacy-note"><span aria-hidden="true">◌</span><p>分数、设置与演示回执使用浏览器 localStorage。清除浏览器站点数据会同时删除本地档案。</p></div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="page-width footer-main"><div><a class="brand brand--footer" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span class="brand-copy"><strong>星环守望</strong><small>ORBITAL WATCH / 2089</small></span></a><p>本机档案。每位玩家的数据由自己的浏览器保管。</p></div><nav class="footer-links" aria-label="页脚导航"><a href="index.html">任务简报</a><a href="game.html">进入星环</a><a href="guide.html">飞行手册</a><a href="about.html">项目档案</a></nav></div><div class="page-width footer-bottom"><span>© <span data-current-year></span> ORBITAL WATCH</span><span>LOCAL STORAGE · NO SERVER</span></div></footer>
+</body>
+</html>

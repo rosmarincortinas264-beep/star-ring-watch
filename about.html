@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="星环守望项目介绍、开发结构、素材来源与课程知识点映射。">
+  <title>项目档案｜星环守望</title>
+  <link rel="icon" href="image/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/arcade.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html" aria-label="星环守望首页"><span class="brand-mark" aria-hidden="true">✦</span><span class="brand-copy"><strong>星环守望</strong><small>ORBITAL WATCH / 2089</small></span></a><button class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="主导航"><a href="index.html">任务简报</a><a href="game.html">进入星环</a><a href="guide.html">飞行手册</a><a href="scores.html">舰长档案</a><a href="about.html" aria-current="page">项目档案</a></nav></div></header>
+  <main id="main-content">
+    <section class="page-banner"><div class="page-width page-banner__inner"><div><p class="eyebrow">PROJECT FILE · WEB PROGRAMMING</p><h1>把一场游戏，<br><em>做成一个完整站点。</em></h1><p>主页负责接引，模拟器负责游玩，飞行手册负责解释规则，舰长档案负责记录。这些页面共享一套视觉系统和清楚的导航。</p></div><div class="banner-orbit banner-orbit--about" aria-hidden="true"><span>✦</span><b>WEB</b><i></i></div></div></section>
+    <section class="page-width project-section"><div class="project-intro"><div><p class="eyebrow">ABOUT THIS PROJECT</p><h2>项目概述</h2><p>《星环守望》以太空巡航为题材，使用 HTML5 Canvas 绘制实时战斗画面。玩家躲避敌人、收集掉落物、冲击更高航段；其余页面提供游戏入口、操作说明、敌机参数、战绩榜与带校验提示的出航登记表。</p><p>项目不需要服务器或第三方库。页面通过普通超链接互相跳转，CSS 与 JavaScript 按职责分文件，静态资源随项目保存，可直接使用 Chrome 或 Edge 打开。</p></div><figure class="project-art"><img src="image/contact-board.svg" alt="原创矢量插画：四种敌机与守门核心的识别面板" loading="lazy"><figcaption>原创绘制的敌机档案插图 / 本地 SVG</figcaption></figure></div>
+      <section class="project-subsection" aria-labelledby="knowledge-title"><p class="eyebrow">COURSE MAP</p><h2 id="knowledge-title">课程知识点落实位置</h2><div class="table-wrap"><table class="data-table"><caption>网页编程基础知识点与项目页面对应关系</caption><thead><tr><th scope="col">课程内容</th><th scope="col">项目实现</th><th scope="col">对应文件</th></tr></thead><tbody><tr><th scope="row">HTML5 语义结构</th><td>使用 header、nav、main、section、article、aside、figure、footer 等结构化标签</td><td>全部 HTML 页面</td></tr><tr><th scope="row">文字、图片、链接</th><td>任务简报、原创 SVG 插图、页内锚点及五页导航链接</td><td>index.html、guide.html 等</td></tr><tr><th scope="row">表格与表单</th><td>敌机参数表、航次榜、呼号与邮箱格式校验、提交后本地反馈</td><td>guide.html、scores.html</td></tr><tr><th scope="row">多媒体嵌入</th><td>飞行手册内嵌可播放的本地 WAV 导航提示音</td><td>guide.html、assets/sonar.wav</td></tr><tr><th scope="row">CSS3 盒模型与布局</th><td>CSS Grid、Flexbox、定位、边距与内边距、边框、渐变、过渡动画</td><td>css/arcade.css、css/game.css</td></tr><tr><th scope="row">响应式和可访问性</th><td>窄屏导航、弹性栅格、键盘焦点、跳过导航、减少动画偏好</td><td>css/arcade.css、js/site.js</td></tr><tr><th scope="row">原生 JavaScript</th><td>Canvas 游戏循环、键盘/指针输入、计分、碰撞、难度、暂停、localStorage 排行榜与表单校验</td><td>js/game.js、js/scores.js</td></tr></tbody></table></div></section>
+      <section class="project-subsection project-subsection--split" aria-labelledby="structure-title"><div><p class="eyebrow">FILE STRUCTURE</p><h2 id="structure-title">项目目录</h2><pre class="tree-block"><code>orbit-arcade/
+├─ index.html       任务简报
+├─ game.html        Canvas 游戏与结算
+├─ guide.html       操作手册与敌机表
+├─ scores.html      战绩榜与出航表单
+├─ about.html       项目档案与课程映射
+├─ css/
+│  ├─ arcade.css    全站样式
+│  └─ game.css      模拟器样式
+├─ js/
+│  ├─ site.js       共用导航与首页数据
+│  ├─ game.js       游戏循环与输入
+│  └─ scores.js     表单与本地排行
+├─ image/           网页插图与图标
+└─ assets/sonar.wav 本地导航音频</code></pre></div><div><p class="eyebrow">ORIGINAL ASSETS</p><h2>素材与制作说明</h2><p>星云主视觉、巡航机和敌机识别面板均为本项目原创 SVG 矢量绘制；手册导航提示音由本地脚本生成。驾驶舱的单发、过载三向射击音效和带主歌、副歌式段落的背景音乐由 Web Audio API 即时合成；守门核心或密集敌潮会加密鼓点，波次推进和低装甲状态会推动节奏提速。页面没有调用远程图片、字体、脚本、CDN 或付费服务，因此离线环境也能显示主体内容。</p><p>作品主题、界面布局、交互逻辑与页面文案均围绕“星环守望”重新设计。GitHub Pages 部署版本仅包含网站页面、脚本和运行素材，不包含课程说明书和演示视频。</p></div></section>
+      <section class="project-subsection"><p class="eyebrow">NEXT CHECKPOINT</p><h2>准备开始下一趟了吗？</h2><p>回到任务简报了解游戏特色，或者直接进入驾驶舱挑战本机最高分。</p><div class="hero-actions"><a class="button button--primary" href="game.html">开始航行 <span aria-hidden="true">↗</span></a><a class="button button--ghost" href="index.html">返回任务简报</a></div></section>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="page-width footer-main"><div><a class="brand brand--footer" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span class="brand-copy"><strong>星环守望</strong><small>ORBITAL WATCH / 2089</small></span></a><p>独立完成的《Web编程基础》期末网页游戏作品。</p></div><nav class="footer-links" aria-label="页脚导航"><a href="index.html">任务简报</a><a href="game.html">进入星环</a><a href="guide.html">飞行手册</a><a href="scores.html">舰长档案</a></nav></div><div class="page-width footer-bottom"><span>© <span data-current-year></span> ORBITAL WATCH</span><span>HTML5 · CSS3 · VANILLA JAVASCRIPT</span></div></footer>
+</body>
+</html>

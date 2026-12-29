@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" fill="none">
+  <defs>
+    <linearGradient id="hull" x1="191" x2="560" y1="73" y2="221" gradientUnits="userSpaceOnUse"><stop stop-color="#e1fcff"/><stop offset=".38" stop-color="#87d8f2"/><stop offset=".73" stop-color="#5c88db"/><stop offset="1" stop-color="#243b77"/></linearGradient>
+    <linearGradient id="wing" x1="314" x2="407" y1="100" y2="234" gradientUnits="userSpaceOnUse"><stop stop-color="#a6e8fa"/><stop offset="1" stop-color="#3e66b7"/></linearGradient>
+    <radialGradient id="flare"><stop stop-color="#fff"/><stop offset=".3" stop-color="#97efff"/><stop offset="1" stop-color="#509aff" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <ellipse cx="180" cy="156" rx="125" ry="30" fill="#61d5ff" opacity=".14" filter="url(#soft)"/>
+  <path d="M115 152c74-16 119-56 200-68l95 42 189 14 48 19-49 20-187 14-96 43c-84-14-125-53-200-66l-33-7z" fill="url(#hull)" stroke="#d8f7ff" stroke-width="3"/>
+  <path d="m322 94 99 48-110 22-89-22z" fill="url(#wing)" stroke="#aeeaff" stroke-opacity=".68" stroke-width="2"/>
+  <path d="m322 213 99-48-110-22-89 22z" fill="#4266b1" stroke="#aeeaff" stroke-opacity=".54" stroke-width="2"/>
+  <path d="m436 133 57 15-57 16-19-10z" fill="#e9fdff"/><path d="m437 161 56-13-56 22-20-8z" fill="#7dd8f5"/>
+  <path d="m330 139 40-17 37 18-37 17z" fill="#183565" stroke="#bcf4ff" stroke-width="2"/><path d="m330 161 40 17 37-18-37-17z" fill="#244b8b"/>
+  <circle cx="111" cy="152" r="31" fill="url(#flare)"/><path d="M91 153H20l51 7-40 18 67-17" stroke="#75e3ff" stroke-width="3" stroke-linecap="round"/>
+  <path d="m560 139 57 7m-58 14 57-8" stroke="#effdff" stroke-opacity=".7" stroke-width="2"/><circle cx="548" cy="152" r="5" fill="#dcfaff"/>
+  <g fill="#8bdfff"><circle cx="295" cy="151" r="5"/><circle cx="305" cy="151" r="2" fill="#eaffff"/></g>
+  <path d="M134 152h-64m108-77-55-28m63 230-55 27" stroke="#8ddfff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="5 7"/>
+</svg>
